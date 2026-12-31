@@ -1,0 +1,41 @@
+{
+  "status": "on",
+  "news": [
+    {
+      "status": "on",
+      "type": "info",
+      "text_id": "Selamat tahun baru 2027! Semoga dagangan makin laris.",
+      "text_en": "Happy new year 2027! May your bakso sell well.",
+      "from": "2026-12-31 00:00",
+      "to": "2027-01-07 23:59",
+      "link": ""
+    },
+    {
+      "status": "on",
+      "type": "tips",
+      "text_id": "Kebun tumbuh dari jarak yang kamu tempuh saat lari.",
+      "text_en": "Your garden grows with the distance you run.",
+      "from": "",
+      "to": "",
+      "link": ""
+    },
+    {
+      "status": "on",
+      "type": "tips",
+      "text_id": "Pet dari kandang ikut berlari bersamamu.",
+      "text_en": "Pets from the pen run along with you.",
+      "from": "",
+      "to": "",
+      "link": ""
+    },
+    {
+      "status": "on",
+      "type": "hello",
+      "text_id": "Punya saran atau nemu bug? Buka SETTING, lalu KIRIM MASUKAN.",
+      "text_en": "Got ideas or found a bug? Open SETTINGS, then SEND FEEDBACK.",
+      "from": "",
+      "to": "",
+      "link": ""
+    }
+  ]
+}
