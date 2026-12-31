@@ -1,0 +1,26 @@
+{
+  "status": "on",
+  "notifications": [
+    {
+      "status": "on",
+      "id": "n-mybo53hx52z",
+      "title_id": "Selamat Tahun Baru 2027!",
+      "title_en": "Happy New Year 2027!",
+      "text_id": "Semoga tahun ini dagangan kamu cepat laris ya!",
+      "text_en": "Semoga tahun ini dagangan kamu cepat laris ya!",
+      "from": "",
+      "to": "",
+      "gift": {
+        "coins": 1000,
+        "diamonds": 100,
+        "items": [
+          {
+            "id": "cart:sespan",
+            "n": 1
+          }
+        ]
+      },
+      "link": ""
+    }
+  ]
+}
