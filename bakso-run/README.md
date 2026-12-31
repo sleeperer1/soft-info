@@ -4,8 +4,9 @@
 |---|---|---|
 | `news-and-ads/running_text.json` | tulisan berjalan di menu utama | dibaca game |
 | `news-and-ads/banners.json` + `news-and-ads/logos/` | iklan gambar dengan logo | belum dibaca game |
-| `info/how_to_play.json` | cara main | belum dibaca game |
-| `info/terms.json` | syarat dan ketentuan | belum dibaca game |
+| `info/how-to-play.html` | halaman cara main | dibuka di browser |
+| `info/terms.html` | halaman syarat dan ketentuan | dibuka di browser |
+| `info/privacy-policy.html` | halaman kebijakan privasi, link untuk Play Console | dibuka di browser |
 
 **Repo ini publik, semua orang bisa membacanya.** Jangan taruh password, kunci, data pribadi, atau nomor HP pengiklan yang tidak boleh umum.
 Setelah game rilis, jangan ganti nama repo, folder, atau file, karena versi lama game tetap mencari alamat yang sama.
