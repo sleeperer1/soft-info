@@ -1,9 +1,9 @@
 {
-  "status": "on",
+  "status": "off",
   "news": [
     {
       "status": "on",
-      "type": "hello",
+      "type": "admin",
       "text_id": "Bang Windah bisa dapat secret map dari ayam hitam dan suntikan di jalur lari.",
       "text_en": "Bang Windah bisa dapat secret map dari ayam hitam dan suntikan di jalur lari.",
       "from": "",
@@ -39,7 +39,7 @@
     },
     {
       "status": "on",
-      "type": "hello",
+      "type": "admin",
       "text_id": "Punya saran atau nemu bug? Buka SETTING, lalu KIRIM MASUKAN.",
       "text_en": "Got ideas or found a bug? Open SETTINGS, then SEND FEEDBACK.",
       "from": "",
